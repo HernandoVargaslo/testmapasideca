@@ -1,0 +1,3 @@
+/* COPYRIGHT Esri - https://js.arcgis.com/5.1/LICENSE.txt */
+//>>built
+define(["../../../chunks/Geometry","../../../chunks/Point2D","../../../chunks/MultiPathImpl","../../../chunks/Envelope","../../../chunks/OperatorProject","../../../core/units","../../support/spatialReferenceUtils"],function(e,t,r,s,i,n,o){"use strict";i.hasPe()||i.injectNoPe$1(e=>{let t,r;"number"==typeof e?t=e:r=e;const s={wkid:t,wkt:r};let i,c;if(r){i=n.isProjectedWKT(r);const e=o.isGeographic(s);if(!i&&!e)throw new Error(`Unsupported WKT type: ${r}`)}else i=!o.isGeographic(s);return c=t&&n.gradGcsIds.has(t)?Math.PI/200:i?n.getMetersPerUnit(s):Math.PI/180,{isPCS:i,metersOrRadiansPerUnit:c,semiMajor:0,wkidOrWkt:e}})});

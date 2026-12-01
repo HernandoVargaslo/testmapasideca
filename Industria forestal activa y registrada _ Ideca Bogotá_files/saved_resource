@@ -1,0 +1,9 @@
+/* COPYRIGHT Esri - https://js.arcgis.com/5.1/LICENSE.txt
+For third party notices, see https://js.arcgis.com/5.1/third-party-notices.txt */
+import "../calcite-components/5.1.1/index.js";
+import "./core.js";
+import "./ai-components/index.js";
+import "./charts-components/index.js";
+import "./coding-components/index.js";
+import "./common-components/index.js";
+import "./map-components/index.js";

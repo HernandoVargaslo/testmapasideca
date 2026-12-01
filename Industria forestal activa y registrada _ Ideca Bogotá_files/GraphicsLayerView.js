@@ -1,0 +1,3 @@
+/* COPYRIGHT Esri - https://js.arcgis.com/5.1/LICENSE.txt */
+//>>built
+define(["../../core/deprecate","../../core/Logger","./LayerView"],function(e,t,i){"use strict";function r(i){e.deprecatedProperty(t.getLogger(i),"highlightOptions",{replacement:"View.highlights",version:"4.34",see:"https://arcg.is/inbTa1#highlights",warnOnce:!0})}return class extends i{constructor(){super(...arguments),this.layer=null}get highlightOptions(){return r(this),null}set highlightOptions(e){r(this)}}});
